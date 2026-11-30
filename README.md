@@ -71,6 +71,9 @@ src/test/java/com/dannycardoso/carbcalc/
 - **DEF-02** – Age, Height and Weight inputs have no accessible label; "cm"/"kg" and the Clear button fail colour
   contrast (Lighthouse/axe).
 
+Evidence is in [`evidence/`](evidence/): the DEF-01 screenshot and the Lighthouse accessibility report for DEF-02
+(the `.html` file is the full report, download and open it in a browser).
+
 Details, plus open questions (OBS-*), are in the Excel file.
 
 ## About this project

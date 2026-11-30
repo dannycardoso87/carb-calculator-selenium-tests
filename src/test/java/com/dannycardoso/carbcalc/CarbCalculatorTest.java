@@ -38,7 +38,7 @@ class CarbCalculatorTest extends BaseTest {
     private static final double[] CARB_SHARES = {0.40, 0.55, 0.65, 0.75};
     /**
      * kcal per gram the site uses to turn calories into grams. NOT published on the page: inferred from the
-     * results (2,207 kcal x 40 % / 3.75 = 235 g) and raised as question OBS-03 in the Excel.
+     * results (2,207 kcal x 40 % / 3.75 = 235 g) and raised as question OBS-02 in the Excel.
      */
     private static final double KCAL_PER_GRAM = 3.75;
     private static final double G_PER_OZ = 28.3495;

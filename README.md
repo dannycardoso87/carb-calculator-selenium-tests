@@ -25,7 +25,7 @@ Tests assert the site against the oracle, not against numbers copied from the si
 also carries a hand-calculated value that checks the oracle itself.
 
 One value is **not** independent: the site converts calories to grams with **3.75 kcal/g**. That factor is
-not published on the page; it was inferred from the results and is logged as question OBS-03.
+not published on the page; it was inferred from the results and is logged as question OBS-02.
 
 ## Run
 

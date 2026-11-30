@@ -73,6 +73,7 @@ src/test/java/com/dannycardoso/carbcalc/
 
 Evidence is in [`evidence/`](evidence/): the DEF-01 screenshot and the Lighthouse accessibility report for DEF-02
 (the `.html` file is the full report, download and open it in a browser).
+The OBS-* screenshots come from the result pages saved during the manual run on 2026-11-28. OBS-03 has no screenshot; its values are in the TC-016 and TC-017 notes.
 
 Details, plus open questions (OBS-*), are in the Excel file.
 
